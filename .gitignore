@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+data/
+adapters/
+eval/
+llm_evaluation/results_*.jsonl
+llm_evaluation/summary_*.csv
+llm_evaluation/*calibration*.csv
+.venv/
+.env
+.idea/
+models/
+hf/

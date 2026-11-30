@@ -1,0 +1,13 @@
+# Versions the scripts were tested with. Install a CUDA build of torch for your GPU first.
+torch>=2.6
+transformers==5.23.0
+trl==1.18.1
+peft==0.21.3
+datasets==5.2.0
+accelerate==1.16.0
+bitsandbytes>=0.45
+pandas
+scikit-learn
+safetensors
+anthropic
+numpy
